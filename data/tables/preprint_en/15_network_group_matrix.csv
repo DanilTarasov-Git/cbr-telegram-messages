@@ -1,0 +1,28 @@
+источник,получатель,источник_en,получатель_en,forwards,copies
+агентства и СМИ,агентства и СМИ,news agencies and major media,news agencies and major media,21,12410
+агентства и СМИ,сетка взаимных копий,news agencies and major media,the financial mutual-copy cluster,93,5283
+агентства и СМИ,"банки, брокеры и РБК",news agencies and major media,"banks, brokers and the RBC group",0,71
+агентства и СМИ,политические,news agencies and major media,political and opinion channels,211,4311
+агентства и СМИ,прочие финансовые и крипто,news agencies and major media,other financial and crypto channels,94,0
+сетка взаимных копий,агентства и СМИ,the financial mutual-copy cluster,news agencies and major media,0,1118
+сетка взаимных копий,сетка взаимных копий,the financial mutual-copy cluster,the financial mutual-copy cluster,156,6015
+сетка взаимных копий,"банки, брокеры и РБК",the financial mutual-copy cluster,"banks, brokers and the RBC group",6,0
+сетка взаимных копий,политические,the financial mutual-copy cluster,political and opinion channels,85,290
+сетка взаимных копий,прочие финансовые и крипто,the financial mutual-copy cluster,other financial and crypto channels,181,227
+"банки, брокеры и РБК",агентства и СМИ,"banks, brokers and the RBC group",news agencies and major media,31,1243
+"банки, брокеры и РБК",сетка взаимных копий,"banks, brokers and the RBC group",the financial mutual-copy cluster,120,571
+"банки, брокеры и РБК","банки, брокеры и РБК","banks, brokers and the RBC group","banks, brokers and the RBC group",1136,37
+"банки, брокеры и РБК",политические,"banks, brokers and the RBC group",political and opinion channels,35,142
+"банки, брокеры и РБК",прочие финансовые и крипто,"banks, brokers and the RBC group",other financial and crypto channels,40,0
+политические,агентства и СМИ,political and opinion channels,news agencies and major media,3,369
+политические,сетка взаимных копий,political and opinion channels,the financial mutual-copy cluster,21,54
+политические,политические,political and opinion channels,political and opinion channels,3685,290
+политические,прочие финансовые и крипто,political and opinion channels,other financial and crypto channels,129,107
+прочие финансовые и крипто,агентства и СМИ,other financial and crypto channels,news agencies and major media,13,188
+прочие финансовые и крипто,сетка взаимных копий,other financial and crypto channels,the financial mutual-copy cluster,54,48
+прочие финансовые и крипто,"банки, брокеры и РБК",other financial and crypto channels,"banks, brokers and the RBC group",9,0
+прочие финансовые и крипто,политические,other financial and crypto channels,political and opinion channels,132,0
+прочие финансовые и крипто,прочие финансовые и крипто,other financial and crypto channels,other financial and crypto channels,174,20
+Банк России,агентства и СМИ,the Bank of Russia,news agencies and major media,2,0
+Банк России,"банки, брокеры и РБК",the Bank of Russia,"banks, brokers and the RBC group",24,0
+Банк России,прочие финансовые и крипто,the Bank of Russia,other financial and crypto channels,9,0

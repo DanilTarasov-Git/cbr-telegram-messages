@@ -1,0 +1,16 @@
+{"key": "пересылки_Панина_в_Демиург", "value": 1713, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "пересылки_Панина_в_РУССТРАТ", "value": 668, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "пересылки_Демиург_в_РУССТРАТ", "value": 407, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "пересылки_СамТыИнвестор_в_РБК", "value": 668, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "пересылки_РБК_в_СамТыИнвестор", "value": 297, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "копии_БДДО_в_Баррель", "value": 1367, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "копии_Банкофф_в_Баррель", "value": 911, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "копии_РИА_в_Ateo", "value": 2003, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "копии_ТАСС_в_Ateo", "value": 1585, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "копии_РБК_в_Ateo", "value": 672, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "копии_channel_1378437077_в_Санкции", "value": 2104, "nd": 0, "evidence": "описательный факт (таблицы рёбер проекта 05_*)", "table": "14_link_counts.csv", "note": "", "script": "14_link_and_day_counts"}
+{"key": "всплесков_дней_пересчёт", "value": 47, "nd": 0, "evidence": "описательный факт (03_days_and_background.csv; флаги проекта)", "table": "", "note": "", "script": "14_link_and_day_counts"}
+{"key": "всплесков_заседания", "value": 11, "nd": 0, "evidence": "описательный факт (03_days_and_background.csv; флаги проекта)", "table": "", "note": "", "script": "14_link_and_day_counts"}
+{"key": "всплесков_коммуникации", "value": 6, "nd": 0, "evidence": "описательный факт (03_days_and_background.csv; флаги проекта)", "table": "", "note": "", "script": "14_link_and_day_counts"}
+{"key": "всплесков_иной_материал_ЦБ", "value": 1, "nd": 0, "evidence": "описательный факт (03_days_and_background.csv; флаги проекта)", "table": "", "note": "", "script": "14_link_and_day_counts"}
+{"key": "всплесков_без_материалов", "value": 29, "nd": 0, "evidence": "описательный факт (03_days_and_background.csv; флаги проекта)", "table": "", "note": "", "script": "14_link_and_day_counts"}

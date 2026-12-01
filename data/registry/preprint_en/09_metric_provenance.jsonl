@@ -1,0 +1,2 @@
+{"key": "метрик_в_таблице_происхождения", "value": 9, "nd": 0, "evidence": "свод документов проекта", "table": "результаты/09_metric_provenance.csv", "note": "", "script": "09_metric_provenance"}
+{"key": "метрик_не_независимых", "value": 2, "nd": 0, "evidence": "свод документов проекта", "table": "результаты/09_metric_provenance.csv", "note": "F1 тематической модели (пороги на тесте) и сквозная точность (пересечение сплитов)", "script": "09_metric_provenance"}

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the working paper and this repository."
+title: "Three Hours of Echo: Policy-Message Alignment around Bank of Russia Decisions on Telegram — replication package"
+type: software
+version: "1.0.1"
+date-released: "2026-12-01"
+license: [MIT, CC-BY-4.0]
+authors:
+  - family-names: Tarasov
+    given-names: Danil M.
+    affiliation: "HSE University, Moscow"
+    email: tarasoff.danil@gmail.com
+  - family-names: Noskov
+    given-names: Gleb E.
+    affiliation: "HSE University, Moscow"
+repository-code: "https://github.com/DanilTarasov-Git/cbr-telegram-messages"
+doi: "10.5281/zenodo.24711782"
+keywords:
+  - central bank communication
+  - Bank of Russia
+  - Telegram
+  - economic narratives
+  - text classification
+  - Hawkes process
+preferred-citation:
+  type: report
+  title: "Three Hours of Echo: Policy-Message Alignment around Bank of Russia Decisions on Telegram"
+  authors:
+    - family-names: Tarasov
+      given-names: Danil M.
+    - family-names: Noskov
+      given-names: Gleb E.
+  year: 2026
+  institution:
+    name: "SSRN"
+  notes: "Working paper. Not peer-reviewed."

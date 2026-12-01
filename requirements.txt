@@ -1,0 +1,18 @@
+# Analysis and figures (levels 1 and 2). Tested with Python 3.13 (Anaconda 2025), pandas 2.x, numpy 2.x.
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+pyarrow>=16
+matplotlib>=3.9
+networkx>=3.3
+statsmodels>=0.14
+openpyxl>=3.1          # only for scripts 07 and 09 (inFOM workbooks)
+pillow>=10             # Figure 1 (PNG resolution)
+# Optional: Figure 1 from HTML (otherwise a matplotlib fallback is drawn)
+# playwright>=1.45  and an installed Google Chrome
+# Rehydration of texts (level 3)
+# telethon>=1.36
+# Inference and training (levels 3 and 4): see code/train/ notebooks
+# torch>=2.3
+# transformers>=4.44
+# huggingface_hub>=0.24

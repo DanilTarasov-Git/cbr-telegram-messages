@@ -1,0 +1,8 @@
+{
+  "note": "Working thresholds used for all results of the paper. The 'thresholds' field in topic_model_config.json holds validation-time values (0.80, 0.35, 0.75, 0.80, 0.95) that were replaced before labeling the corpus and should not be used.",
+  "t1_relevant": 0.80,
+  "t2_relevant": 0.85,
+  "t3_relevant": 0.90,
+  "t4_relevant": 0.93,
+  "t5_relevant": 0.95
+}

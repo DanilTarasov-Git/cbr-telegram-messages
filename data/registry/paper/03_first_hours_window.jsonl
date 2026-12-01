@@ -1,0 +1,166 @@
+{"key": "первый_час_пар_в_среднем", "value": 83.7, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_hourly_profile.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "первый_час_к_фону_раз", "value": 14.946428571428573, "nd": 0, "evidence": "описательный факт (отношение к фону того же дня недели и часа)", "table": "результаты/таблицы/03_hourly_profile.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "третий_час_к_фону_раз", "value": 8.784722222222223, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_hourly_profile.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_доля_в_первый_час_%", "value": 33.58024691358025, "nd": 0, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_доля_в_три_часа_%", "value": 62.36331569664904, "nd": 0, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_просмотры_в_первый_час_%", "value": 43.870436546677304, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_просмотры_в_три_часа_%", "value": 67.62543055016621, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_доля_в_три_часа_t1_%", "value": 70.1779359430605, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_доля_в_три_часа_t2_%", "value": 73.36956521739131, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_доля_в_три_часа_t3_%", "value": 50.505050505050505, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_доля_в_три_часа_t4_%", "value": 50.44776119402985, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_доля_в_три_часа_t5_%", "value": 43.202416918429, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t1_%", "value": 67.75067750677508, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t1_просм_%", "value": 68.82489935668991, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки до_t1", "value": 369, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t2_%", "value": 69.14893617021278, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t2_просм_%", "value": 77.57608376553479, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки до_t2", "value": 94, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t3_%", "value": 76.35135135135135, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t3_просм_%", "value": 81.68507142064063, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки до_t3", "value": 296, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t4_%", "value": 16.037735849056602, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t4_просм_%", "value": 12.333813418473962, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки до_t4", "value": 212, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t5_%", "value": 34.68208092485549, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_t5_просм_%", "value": 29.653953103689368, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки до_t5", "value": 173, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_все_%", "value": 55.506993006993014, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки до_все_просм_%", "value": 50.5545412133927, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки до_все", "value": 1144, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_агентств_сутки до_%", "value": 24.3006993006993, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_финансовых_сутки до_%", "value": 54.807692307692314, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_политических_сутки до_%", "value": 12.325174825174825, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t1_%", "value": 90.973630831643, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t1_просм_%", "value": 93.62541036830513, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_первые 3 часа_t1", "value": 986, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t2_%", "value": 97.03703703703704, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t2_просм_%", "value": 99.0831010772218, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_первые 3 часа_t2", "value": 270, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t3_%", "value": 86.5, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t3_просм_%", "value": 88.86697359542488, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_первые 3 часа_t3", "value": 200, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t4_%", "value": 82.24852071005917, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t4_просм_%", "value": 89.71665061885817, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_первые 3 часа_t4", "value": 169, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t5_%", "value": 65.73426573426573, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_t5_просм_%", "value": 55.315692015493454, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_первые 3 часа_t5", "value": 143, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_все_%", "value": 88.51809954751131, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_первые 3 часа_все_просм_%", "value": 90.86050403613882, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_первые 3 часа_все", "value": 1768, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_агентств_первые 3 часа_%", "value": 36.255656108597286, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_финансовых_первые 3 часа_%", "value": 44.51357466063348, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_политических_первые 3 часа_%", "value": 6.957013574660634, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t1_%", "value": 74.46300715990454, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t1_просм_%", "value": 77.47084127445505, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_часы 3–24_t1", "value": 419, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t2_%", "value": 77.55102040816327, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t2_просм_%", "value": 76.7544571755501, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_часы 3–24_t2", "value": 98, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t3_%", "value": 73.46938775510205, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t3_просм_%", "value": 72.3555680516111, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_часы 3–24_t3", "value": 196, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t4_%", "value": 41.566265060240966, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t4_просм_%", "value": 44.61650688418093, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_часы 3–24_t4", "value": 166, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t5_%", "value": 67.02127659574468, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_t5_просм_%", "value": 66.83783427507598, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_часы 3–24_t5", "value": 188, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_все_%", "value": 68.13495782567948, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_часы 3–24_все_просм_%", "value": 68.86742583298181, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_часы 3–24_все", "value": 1067, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_агентств_часы 3–24_%", "value": 33.64573570759138, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_финансовых_часы 3–24_%", "value": 44.14245548266167, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_политических_часы 3–24_%", "value": 14.901593252108716, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t1_%", "value": 65.69343065693431, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t1_просм_%", "value": 71.32776880823359, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 2–3_t1", "value": 274, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t2_%", "value": 62.5, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t2_просм_%", "value": 70.62623615012407, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 2–3_t2", "value": 40, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t3_%", "value": 68.26923076923077, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t3_просм_%", "value": 67.4207593447994, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 2–3_t3", "value": 208, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t4_%", "value": 15.555555555555555, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t4_просм_%", "value": 13.006371760356892, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 2–3_t4", "value": 180, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t5_%", "value": 56.315789473684205, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_t5_просм_%", "value": 47.41161558112996, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 2–3_t5", "value": 190, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_все_%", "value": 54.035874439461885, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 2–3_все_просм_%", "value": 51.845803444043625, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 2–3_все", "value": 892, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_агентств_сутки 2–3_%", "value": 19.843049327354258, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_финансовых_сутки 2–3_%", "value": 57.7354260089686, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_политических_сутки 2–3_%", "value": 14.798206278026907, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t1_%", "value": 62.928348909657316, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t1_просм_%", "value": 65.85495802373312, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 4–5_t1", "value": 321, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t2_%", "value": 52.87356321839081, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t2_просм_%", "value": 48.59061086260896, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 4–5_t2", "value": 87, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t3_%", "value": 69.63087248322147, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t3_просм_%", "value": 75.44247189887551, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 4–5_t3", "value": 596, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t4_%", "value": 11.510791366906476, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t4_просм_%", "value": 17.505970987414727, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 4–5_t4", "value": 278, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t5_%", "value": 55.88972431077694, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_t5_просм_%", "value": 52.01564803593578, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 4–5_t5", "value": 399, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_все_%", "value": 54.6103509815586, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "эхо_сутки 4–5_все_просм_%", "value": 58.46550509166699, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "пар_сутки 4–5_все", "value": 1681, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_агентств_сутки 4–5_%", "value": 24.687685901249257, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_финансовых_сутки 4–5_%", "value": 56.39500297441998, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "доля_политических_сутки 4–5_%", "value": 10.172516359309935, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "разрыв_3ч_минус_сутки23_t1_пп", "value": 25.280200174708696, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "разрыв_3ч_минус_сутки23_t2_пп", "value": 34.53703703703704, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "разрыв_3ч_минус_сутки23_t3_пп", "value": 18.230769230769226, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "разрыв_3ч_минус_сутки23_t4_пп", "value": 66.69296515450361, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "разрыв_3ч_минус_сутки23_t5_пп", "value": 9.418476260581528, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "разрыв_3ч_минус_сутки23_все_пп", "value": 34.48222510804943, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_echo_by_phase.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "разрыв_t4_без_одного_заседания_мин_пп", "value": 64.4311377245509, "nd": 0, "evidence": "проверка устойчивости", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "разрыв_t4_без_одного_заседания_макс_пп", "value": 70.71359380045205, "nd": 0, "evidence": "проверка устойчивости", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "пятниц_для_плацебо", "value": 55, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_доля_в_три_часа_медиана_%", "value": 31.740135325249547, "nd": 0, "evidence": "плацебо", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_p_концентрация", "value": 0.001996007984031936, "nd": 3, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_p_разрыв_t1", "value": 0.007984031936127744, "nd": 3, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_медиана_разрыв_t1_пп", "value": 3.1426602694977497, "nd": 0, "evidence": "плацебо", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_p_разрыв_t2", "value": 0.066, "nd": 3, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_медиана_разрыв_t2_пп", "value": 1.6129032258064484, "nd": 0, "evidence": "плацебо", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_p_разрыв_t3", "value": 0.003992015968063872, "nd": 3, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_медиана_разрыв_t3_пп", "value": 1.3458187617254254, "nd": 0, "evidence": "плацебо", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_p_разрыв_t4", "value": 0.001996007984031936, "nd": 3, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_медиана_разрыв_t4_пп", "value": -1.097513597513597, "nd": 0, "evidence": "плацебо", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_p_разрыв_t5", "value": 0.5568862275449101, "nd": 3, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_медиана_разрыв_t5_пп", "value": 11.528286528286525, "nd": 0, "evidence": "плацебо", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_p_разрыв_все", "value": 0.001996007984031936, "nd": 3, "evidence": "причинная оценка с плацебо (реакция медиаслоя на заседание)", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "плацебо_медиана_разрыв_все_пп", "value": 6.78847847787015, "nd": 0, "evidence": "плацебо", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "минут_до_первого_поста_агентства и СМИ", "value": 1.7666666666666666, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_first_posts.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "минут_до_первого_поста_банковские", "value": 3.6666666666666665, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_first_posts.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "минут_до_первого_поста_криптовалютные", "value": 6.291666666666667, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_first_posts.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "минут_до_первого_поста_официальные", "value": 1.5166666666666666, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_first_posts.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "минут_до_первого_поста_политические", "value": 127.46666666666667, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_first_posts.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "минут_до_первого_поста_финансовые", "value": 13.016666666666666, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_first_posts.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "первые_сутки_доля_в_первые_10_минут_%", "value": 21.199294532627867, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "три_дня_вокруг_заседаний_доля_дней_%", "value": 7.205240174672489, "nd": 1, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "три_дня_вокруг_заседаний_доля_пар_%", "value": 14.956813689654238, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "три_дня_вокруг_заседаний_доля_просмотров_%", "value": 16.95833077612455, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "день_заседания_к_фону_раз", "value": 3.1514364423455334, "nd": 1, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "день_коммуникации_вне_заседания_к_фону_раз", "value": 1.3321603128054742, "nd": 1, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "дней_коммуникации_вне_заседаний", "value": 31, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "обычный_день_к_фону_раз", "value": 1.0345824135703652, "nd": 1, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "всплесков_дней", "value": 47, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "всплесков_в_дни_заседаний", "value": 11, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "всплесков_в_дни_коммуникаций", "value": 6, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "всплесков_без_материала_цб", "value": 29, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "всплесков_порог_к_фону_раз", "value": 1.625, "nd": 2, "evidence": "описательный факт", "table": "результаты/таблицы/03_days_and_background.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "среда_19_20_росстат_раз", "value": 6.789023841655421, "nd": 1, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "среда_19_20_релевантных_раз", "value": 1.439930855661193, "nd": 2, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "постов_канала_банка_россии", "value": 725, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "03_first_hours_window"}
+{"key": "канал_цб_постов_про_дкп_вне_заседаний", "value": 189, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/03_bank_of_russia_channel_reaction.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "канал_цб_отношение_медиана_вне_заседаний", "value": 1.0884658454647256, "nd": 2, "evidence": "оценка с контролем (фон — часовой профиль дня недели)", "table": "результаты/таблицы/03_bank_of_russia_channel_reaction.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "канал_цб_уилкоксон_p_вне_заседаний", "value": 0.0015394356105738441, "nd": 3, "evidence": "оценка с контролем", "table": "результаты/таблицы/03_bank_of_russia_channel_reaction.csv", "note": "", "script": "03_first_hours_window"}
+{"key": "канал_цб_отношение_медиана_в_дни_заседаний", "value": 4.431567328918322, "nd": 2, "evidence": "оценка с контролем", "table": "результаты/таблицы/03_bank_of_russia_channel_reaction.csv", "note": "", "script": "03_first_hours_window"}

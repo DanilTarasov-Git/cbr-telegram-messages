@@ -1,0 +1,26 @@
+{"key": "постов_в_корпусе", "value": 936208, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "каналов", "value": 95, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "постов_после_31_августа_по_москве", "value": 87, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "релевантных_после_31_августа_по_москве", "value": 0, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "корпус_utc_начало", "value": "2023-06-01 00:01:01+00:00", "nd": null, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "корпус_utc_конец", "value": "2024-08-31 23:52:07+00:00", "nd": null, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "хоукс_событий", "value": 20206, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "хоукс_событий_с_совпавшей_меткой", "value": 58, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "хоукс_пар_совпавших_меток", "value": 29, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "мин_вероятность_положительных_t1", "value": 0.80029296875, "nd": 3, "evidence": "свойство меток", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "рабочий_порог_t1", "value": 0.8, "nd": 2, "evidence": "свойство меток (common.py проекта)", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "мин_вероятность_положительных_t2", "value": 0.85009765625, "nd": 3, "evidence": "свойство меток", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "рабочий_порог_t2", "value": 0.85, "nd": 2, "evidence": "свойство меток (common.py проекта)", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "мин_вероятность_положительных_t3", "value": 0.900390625, "nd": 3, "evidence": "свойство меток", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "рабочий_порог_t3", "value": 0.9, "nd": 2, "evidence": "свойство меток (common.py проекта)", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "мин_вероятность_положительных_t4", "value": 0.93017578125, "nd": 3, "evidence": "свойство меток", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "рабочий_порог_t4", "value": 0.93, "nd": 2, "evidence": "свойство меток (common.py проекта)", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "мин_вероятность_положительных_t5", "value": 0.95068359375, "nd": 3, "evidence": "свойство меток", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "рабочий_порог_t5", "value": 0.95, "nd": 2, "evidence": "свойство меток (common.py проекта)", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "эталон_постов", "value": 5257, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "эталон_с_хотя_бы_одним_посылом", "value": 3433, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "эталон_пар_с_направлением", "value": 4413, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "эталон_пар_к_посылу", "value": 2627, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "эталон_пар_против", "value": 1786, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "заседаний_с_текстами_релиза", "value": 8, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}
+{"key": "заседания_без_текстов", "value": "2023-06-09; 2023-07-21", "nd": null, "evidence": "описательный факт", "table": "", "note": "", "script": "00_footnote_checks"}

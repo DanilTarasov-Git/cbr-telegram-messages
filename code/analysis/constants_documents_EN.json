@@ -1,0 +1,341 @@
+{
+  "_описание": "Числа, взятые из документов проекта и опубликованных источников, а не из расчётов; каждое с указанием файла. Включаются в РЕЕСТР_ЧИСЕЛ_EN.md скриптом реестр_EN.py.",
+  "записи": [
+    {
+      "key": "таргетирование_с_года",
+      "value": 2015,
+      "nd": 0,
+      "evidence": "опубликованный источник",
+      "note": "Bank of Russia (2025), Monetary Policy Guidelines 2026–2028, p. 28 (3_контекст/первоисточники/ОНДКП_2026-2028_Банк_России.pdf): transition to inflation targeting from 2015"
+    },
+    {
+      "key": "плавающий_курс_с",
+      "value": "November 2014",
+      "nd": null,
+      "evidence": "опубликованный источник",
+      "note": "same document, p. 28: floating exchange rate from November 2014"
+    },
+    {
+      "key": "направление_macro_F1_тест",
+      "value": 0.756,
+      "nd": 2,
+      "evidence": "свойство меток (документ о метриках)",
+      "note": "3_контекст/качество_разметки/модели_BERT_обучение_и_метрики.md, test metrics of the direction model"
+    },
+    {
+      "key": "направление_точность_тест",
+      "value": 0.762,
+      "nd": 2,
+      "evidence": "свойство меток (документ о метриках)",
+      "note": "same document"
+    },
+    {
+      "key": "направление_пар_тест",
+      "value": 865,
+      "nd": 0,
+      "evidence": "описательный факт (документ о метриках)",
+      "note": "same document: test 865 pairs (513 +, 352 −)"
+    },
+    {
+      "key": "направление_пар_обучение",
+      "value": 3022,
+      "nd": 0,
+      "evidence": "описательный факт (документ о метриках)",
+      "note": "train 3,022 (1,817 +, 1,205 −)"
+    },
+    {
+      "key": "направление_пар_валидация",
+      "value": 526,
+      "nd": 0,
+      "evidence": "описательный факт (документ о метриках)",
+      "note": "valid 526 (297 +, 229 −)"
+    },
+    {
+      "key": "направление_матрица_ошибок",
+      "value": "true − 263/89; true + 117/396",
+      "nd": null,
+      "evidence": "свойство меток (документ о метриках)",
+      "note": "rows true class, columns predicted −/+"
+    },
+    {
+      "key": "направление_ROC_AUC",
+      "value": 0.828,
+      "nd": 2,
+      "evidence": "свойство меток (документ о метриках)",
+      "note": "same document"
+    },
+    {
+      "key": "вес_слабых_негативов",
+      "value": 0.2,
+      "nd": 1,
+      "evidence": "параметр обучения (конфиг модели)",
+      "note": "topic model config: annotated=False in train with weight 0.2"
+    },
+    {
+      "key": "доля_теста",
+      "value": 20,
+      "nd": 0,
+      "evidence": "параметр обучения",
+      "note": "20% test, stratified by the combination of five labels, seed 42"
+    },
+    {
+      "key": "зерно_разбиения",
+      "value": 42,
+      "nd": 0,
+      "evidence": "параметр обучения",
+      "note": "classifiers/scripts/split_train_test.py"
+    },
+    {
+      "key": "обучающий_корпус_строк",
+      "value": 66180,
+      "nd": 0,
+      "evidence": "описательный факт (история обучения)",
+      "note": "bert_training_history.md: full 66,180; train 52,946; test 13,234"
+    },
+    {
+      "key": "тема_позитивов_t1",
+      "value": 1219,
+      "nd": 0,
+      "evidence": "описательный факт (история обучения)",
+      "note": "after revision of t1 and t4"
+    },
+    {
+      "key": "тема_позитивов_t2",
+      "value": 506,
+      "nd": 0,
+      "evidence": "описательный факт (история обучения)",
+      "note": ""
+    },
+    {
+      "key": "тема_позитивов_t3",
+      "value": 1302,
+      "nd": 0,
+      "evidence": "описательный факт (история обучения)",
+      "note": ""
+    },
+    {
+      "key": "тема_позитивов_t4",
+      "value": 648,
+      "nd": 0,
+      "evidence": "описательный факт (история обучения)",
+      "note": ""
+    },
+    {
+      "key": "тема_позитивов_t5",
+      "value": 738,
+      "nd": 0,
+      "evidence": "описательный факт (история обучения)",
+      "note": ""
+    },
+    {
+      "key": "ревизия_t1_до",
+      "value": 2032,
+      "nd": 0,
+      "evidence": "описательный факт (ревизия тем)",
+      "note": "как_делалась_разметка.md; NIRS p. 7"
+    },
+    {
+      "key": "ревизия_t4_до",
+      "value": 2701,
+      "nd": 0,
+      "evidence": "описательный факт (ревизия тем)",
+      "note": "same"
+    },
+    {
+      "key": "ручная_проверка_постов",
+      "value": 250,
+      "nd": 0,
+      "evidence": "описательный факт",
+      "note": "NIRS p. 7; как_делалась_разметка.md"
+    },
+    {
+      "key": "ПГ_классификатор_macro_F1",
+      "value": 0.6975,
+      "nd": 2,
+      "evidence": "опубликованный артефакт проекта",
+      "note": "topic_classifier_production/GOALS_AND_RESEARCH.md: macro F1 0.6975 on the published split"
+    },
+    {
+      "key": "ПГ_классификатор_macro_F1_авторское",
+      "value": 0.7775,
+      "nd": 2,
+      "evidence": "опубликованный источник",
+      "note": "Polekhina and Guseva, Appendix 7, SVC family"
+    },
+    {
+      "key": "ПГ_классификатор_CI_ниж",
+      "value": 0.6596,
+      "nd": 2,
+      "evidence": "опубликованный артефакт проекта",
+      "note": "bootstrap 95% interval"
+    },
+    {
+      "key": "ПГ_классификатор_CI_верх",
+      "value": 0.7297,
+      "nd": 2,
+      "evidence": "опубликованный артефакт проекта",
+      "note": "bootstrap 95% interval"
+    },
+    {
+      "key": "ПГ_классификатор_рубрик",
+      "value": 8,
+      "nd": 0,
+      "evidence": "опубликованный артефакт проекта",
+      "note": "eight categories"
+    },
+    {
+      "key": "тема_модель_базовая",
+      "value": "ai-forever/ruBert-base",
+      "nd": null,
+      "evidence": "конфиг модели",
+      "note": "both models are ruBERT-base, not large"
+    },
+    {
+      "key": "хоукс_итераций_EM",
+      "value": 1500,
+      "nd": 0,
+      "evidence": "параметр расчёта",
+      "note": "06_hawkes_and_network.py: iters=1500"
+    },
+    {
+      "key": "хоукс_полузатухание_быстрое_часов",
+      "value": 2,
+      "nd": 0,
+      "evidence": "параметр модели",
+      "note": ""
+    },
+    {
+      "key": "хоукс_полузатухание_медленное_суток",
+      "value": 5,
+      "nd": 0,
+      "evidence": "параметр модели",
+      "note": ""
+    },
+    {
+      "key": "хоукс_полузатухание_заседаний_суток",
+      "value": 1.5,
+      "nd": 1,
+      "evidence": "параметр модели",
+      "note": ""
+    },
+    {
+      "key": "время_внеочередного_релиза",
+      "value": "10:30",
+      "nd": null,
+      "evidence": "параметр расчёта (common.py)",
+      "note": "15 August 2023"
+    },
+    {
+      "key": "дата_сбора_корпуса",
+      "value": "9–10 June 2026",
+      "nd": null,
+      "evidence": "описательный факт (документ проекта)",
+      "note": "3_контекст/как_делалась_разметка.md: posts downloaded via Telethon on 9–10 June 2026; view counts as of collection"
+    },
+    {
+      "key": "яйца_цена_янв2024_руб",
+      "value": 132.4,
+      "nd": 0,
+      "evidence": "описательный факт (Росстат, таблица проекта)",
+      "note": "результаты/таблицы/08_eggs_by_month.csv, month 2024-01"
+    },
+    {
+      "key": "яйца_заметили_2023-10_%",
+      "value": 22.5,
+      "nd": 0,
+      "evidence": "описательный факт (инФОМ, таблица проекта)",
+      "note": "08_eggs_by_month.csv"
+    },
+    {
+      "key": "выровн_SignalyRTsB_влияние_на_пост",
+      "value": 2.088,
+      "nd": 2,
+      "evidence": "оценка модели (таблица 06b)",
+      "note": "результаты/06b_channels_model_and_network_aligned.csv"
+    },
+    {
+      "key": "выровн_SignalyRTsB_сеть_на_пост",
+      "value": 0.0149,
+      "nd": 3,
+      "evidence": "описательный факт (таблица 06b)",
+      "note": "same"
+    },
+    {
+      "key": "выровн_MarketTwits_влияние_на_пост",
+      "value": 1.899,
+      "nd": 2,
+      "evidence": "оценка модели (таблица 06b)",
+      "note": "same"
+    },
+    {
+      "key": "выровн_MarketTwits_сеть_на_пост",
+      "value": 0.0259,
+      "nd": 3,
+      "evidence": "описательный факт (таблица 06b)",
+      "note": "same"
+    },
+    {
+      "key": "пересылки_РБК_от_Сам_ты_инвестор",
+      "value": 668,
+      "nd": 0,
+      "evidence": "описательный факт (таблица 05)",
+      "note": "05_forwards_edges_panel.csv: src Сам ты инвестор!, dst РБК"
+    },
+    {
+      "key": "пересылки_Сам_ты_инвестор_от_РБК",
+      "value": 297,
+      "nd": 0,
+      "evidence": "описательный факт (таблица 05)",
+      "note": "05_forwards_edges_panel.csv: src РБК, dst Сам ты инвестор!"
+    },
+    {
+      "key": "доля_агентств_первые3ч_t4_%",
+      "value": 31.4,
+      "nd": 0,
+      "evidence": "описательный факт (таблица 03)",
+      "note": "03_echo_by_phase.csv, t4, первые 3 часа"
+    },
+    {
+      "key": "доля_агентств_сутки23_t4_%",
+      "value": 33.3,
+      "nd": 0,
+      "evidence": "описательный факт (таблица 03)",
+      "note": "03_echo_by_phase.csv, t4, сутки 2–3"
+    },
+    {
+      "key": "уилсон_60_из_77",
+      "value": "0.67–0.86",
+      "nd": null,
+      "evidence": "арифметика (интервал Уилсона 95%)",
+      "note": "from 60/77"
+    },
+    {
+      "key": "уилсон_41_из_50",
+      "value": "0.69–0.90",
+      "nd": null,
+      "evidence": "арифметика (интервал Уилсона 95%)",
+      "note": "from 41/50"
+    },
+    {
+      "key": "бонферрони_p_разрыв_t1_t3_t4",
+      "value": "0.04, 0.02, 0.01",
+      "nd": null,
+      "evidence": "арифметика (p × 5)",
+      "note": "0.008, 0.004, 0.002 × 5"
+    },
+    {
+      "key": "фишер_интервал_rho_0.12_n25",
+      "value": "−0.30 to 0.51",
+      "nd": null,
+      "evidence": "арифметика (z-преобразование Фишера, n = 25)",
+      "note": "approximate 95% interval"
+    },
+    {
+      "key": "окно8_первые3ч_t4_цитирующих_пар",
+      "value": 81,
+      "nd": 0,
+      "evidence": "арифметика (140 − 59)",
+      "note": "share 58%"
+    }
+  ]
+}

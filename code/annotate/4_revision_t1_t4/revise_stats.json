@@ -1,0 +1,22 @@
+{
+  "revise": [
+    "t1",
+    "t4"
+  ],
+  "themes": {
+    "t1": {
+      "было_relevant": 2032,
+      "стало_relevant": 1219,
+      "keep": 1219,
+      "drop": 813,
+      "drop_rate": 0.4
+    },
+    "t4": {
+      "было_relevant": 2701,
+      "стало_relevant": 648,
+      "keep": 648,
+      "drop": 2053,
+      "drop_rate": 0.76
+    }
+  }
+}

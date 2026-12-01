@@ -1,0 +1,48 @@
+{"key": "постов_в_корпусе", "value": 936208, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "каналов_идентификаторов", "value": 95, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "каналов_имён", "value": 94, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "месяцев_окна", "value": 15, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "постов_за_пределами_окна_по_Москве", "value": 87, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "постов_в_месяц_мин", "value": 56528, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "постов_в_месяц_макс", "value": 69957, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "прошли_фильтр", "value": 279134, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "прошли_фильтр_%", "value": 29.815382906362686, "nd": 1, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "релевантных_постов", "value": 32573, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "релевантных_постов_%_корпуса", "value": 3.479248201254422, "nd": 1, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "медиана_просмотров_поста", "value": 46021.0, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "агентств_каналов", "value": 26, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "агентства_доля_постов_%", "value": 52.61832840565344, "nd": 1, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "агентства_доля_просмотров_%", "value": 79.39821826558791, "nd": 1, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "каналов_типа_агентства и СМИ", "value": 26, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "каналов_типа_банковские", "value": 5, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "каналов_типа_криптовалютные", "value": 6, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "каналов_типа_официальные", "value": 2, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "каналов_типа_политические", "value": 21, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "каналов_типа_финансовые", "value": 35, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/01_channel_types_corpus.csv", "note": "", "script": "01_data_and_labels"}
+{"key": "пар_пост_посыл", "value": 36933, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "постов_с_двумя_и_более_посылами", "value": 3838, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "пар_t1", "value": 8831, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "порог_t1", "value": 0.8, "nd": 2, "evidence": "свойство меток", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "пар_t2", "value": 2586, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "порог_t2", "value": 0.85, "nd": 2, "evidence": "свойство меток", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "пар_t3", "value": 11512, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "порог_t3", "value": 0.9, "nd": 2, "evidence": "свойство меток", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "пар_t4", "value": 6388, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "порог_t4", "value": 0.93, "nd": 2, "evidence": "свойство меток", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "пар_t5", "value": 7616, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "порог_t5", "value": 0.95, "nd": 2, "evidence": "свойство меток", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "эталон_постов", "value": 5257, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "эталон_релевантных", "value": 3433, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "эталон_найдено_в_корпусе", "value": 4737, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "полнота_фильтра_по_эталону_%", "value": 96.82024659312135, "nd": 1, "evidence": "описательный факт (верхняя оценка)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "полнота_фильтра_по_эталону_просмотры_%", "value": 96.40208377868511, "nd": 1, "evidence": "описательный факт (верхняя оценка)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "эталон_нерелевантные_прошли_фильтр_%", "value": 91.90332326283988, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "F1_тема_t1", "value": 0.844, "nd": 2, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "F1_тема_t2", "value": 0.533, "nd": 2, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "F1_тема_t3", "value": 0.495, "nd": 2, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "F1_тема_t4", "value": 0.555, "nd": 2, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "F1_тема_t5", "value": 0.853, "nd": 2, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "точность_направления", "value": 0.762, "nd": 2, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "направление_человек_нейтрально_%", "value": 26, "nd": 0, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "согласие_человека_со_знаком_эталона_%", "value": 78, "nd": 0, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}
+{"key": "согласие_человека_со_знаком_модели_%", "value": 82, "nd": 0, "evidence": "свойство меток: 3_контекст/качество_разметки (документ о моделях и ручной проверке)", "table": "", "note": "", "script": "01_data_and_labels"}

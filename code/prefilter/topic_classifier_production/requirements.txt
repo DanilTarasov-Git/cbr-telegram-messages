@@ -1,0 +1,25 @@
+# Production inference dependencies
+# Tested with Python 3.10 and 3.11
+
+# Core ML / data
+scikit-learn==1.6.1
+numpy>=1.24,<3
+pandas>=2.0
+joblib>=1.3
+
+# Required by NBP stacker (CatBoost native text features)
+catboost>=1.2
+
+# Required by some legacy v2 models (imblearn pipelines persisted in joblib)
+imbalanced-learn>=0.10
+
+# Russian text preprocessing (lemmatization + stopwords)
+pymorphy3>=2.0
+pymorphy3-dicts-ru>=2.4
+nltk>=3.8
+
+# I/O
+pyarrow>=14   # for .parquet read/write
+
+# Optional: for openpyxl support to read .xlsx inputs
+openpyxl>=3.1

@@ -1,0 +1,100 @@
+{
+  "Защита прав потребителей": {
+    "threshold": -0.4486525310652967,
+    "best_f1_test": 0.5774647887323944,
+    "precision_test": 0.5256410256410257,
+    "recall_test": 0.640625,
+    "scores_range": [
+      -7.635666891505682,
+      6.051704406403077
+    ],
+    "n_test": 1093,
+    "n_pos_test": 64,
+    "broken": false
+  },
+  "ДКП в мире": {
+    "threshold": 0.46274595925057405,
+    "best_f1_test": 0.9048843187660668,
+    "precision_test": 0.9565217391304348,
+    "recall_test": 0.8585365853658536,
+    "scores_range": [
+      -6.0500346601514945,
+      8.591479664669698
+    ],
+    "n_test": 1093,
+    "n_pos_test": 205,
+    "broken": false
+  },
+  "ДКП": {
+    "threshold": 0.3210717157954227,
+    "best_f1_test": 0.7564935064935064,
+    "precision_test": 0.7125382262996942,
+    "recall_test": 0.8062283737024222,
+    "scores_range": [
+      2.807581516353063e-05,
+      0.9999452461703459
+    ],
+    "n_test": 1093,
+    "n_pos_test": 289,
+    "broken": false
+  },
+  "Финансовый рынок": {
+    "threshold": -0.03979517368432095,
+    "best_f1_test": 0.7904191616766467,
+    "precision_test": 0.7586206896551724,
+    "recall_test": 0.825,
+    "scores_range": [
+      -6.036581656052309,
+      6.160963638015913
+    ],
+    "n_test": 1093,
+    "n_pos_test": 400,
+    "broken": false
+  },
+  "НБП": {
+    "threshold": 2.855964575209355,
+    "broken": true,
+    "reason": "NBPStackedClassifier.base_E (CatBoost-text) is unloadable",
+    "n_test": 1093,
+    "n_pos_test": 40
+  },
+  "Финтех": {
+    "threshold": -0.5282922116368693,
+    "best_f1_test": 0.6285714285714286,
+    "precision_test": 0.5892857142857143,
+    "recall_test": 0.673469387755102,
+    "scores_range": [
+      -5.566379320259008,
+      5.1172238391595695
+    ],
+    "n_test": 1093,
+    "n_pos_test": 49,
+    "broken": false
+  },
+  "Геополитика": {
+    "threshold": 0.48638789347355704,
+    "best_f1_test": 0.6105263157894737,
+    "precision_test": 0.7837837837837838,
+    "recall_test": 0.5,
+    "scores_range": [
+      -7.407234532847668,
+      6.558405144489884
+    ],
+    "n_test": 1093,
+    "n_pos_test": 58,
+    "broken": false
+  },
+  "НДО": {
+    "threshold": -0.7792062371471058,
+    "best_f1_test": 0.8387096774193549,
+    "precision_test": 0.8666666666666667,
+    "recall_test": 0.8125,
+    "scores_range": [
+      -7.064169453890637,
+      3.039077867648695
+    ],
+    "n_test": 1093,
+    "n_pos_test": 16,
+    "broken": false
+  }
+}

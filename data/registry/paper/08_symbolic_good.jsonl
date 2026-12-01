@@ -1,0 +1,22 @@
+{"key": "яйца_доля_постов_против_дек2023_%", "value": 22.98305084745763, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_доля_постов_против_дек2023_%_точно", "value": 22.98305084745763, "nd": 1, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_доля_просмотров_против_дек2023_%", "value": 27.252347451764525, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_доля_постов_против_апр2024_%", "value": 4.2792792792792795, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_доля_постов_против_спокойные_месяцы_медиана_%", "value": 0.6756756756756757, "nd": 1, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_постов_против_дек2023", "value": 339, "nd": 0, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_заметили_2023-06_%", "value": 16.089109, "nd": 0, "evidence": "описательный факт (инФОМ)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_заметили_2023-11_%", "value": 33.564356, "nd": 0, "evidence": "описательный факт (инФОМ)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_заметили_2023-12_%", "value": 65.306122, "nd": 0, "evidence": "описательный факт (инФОМ)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_заметили_2024-01_%", "value": 77.029703, "nd": 0, "evidence": "описательный факт (инФОМ)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_заметили_2024-04_%", "value": 51.593625, "nd": 0, "evidence": "описательный факт (инФОМ)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_заметили_2024-08_%", "value": 31.74839, "nd": 0, "evidence": "описательный факт (инФОМ)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_цена_июнь2023_руб", "value": 77.5875, "nd": 0, "evidence": "описательный факт (Росстат)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_цена_дек2023_руб", "value": 124.54249999999999, "nd": 0, "evidence": "описательный факт (Росстат)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_рост_цены_июнь_дек_%", "value": 60.51876913162555, "nd": 0, "evidence": "описательный факт (Росстат)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_корр_цена_и_заметили", "value": 0.9525625110206215, "nd": 2, "evidence": "корреляция (15 месяцев)", "table": "результаты/таблицы/08_eggs_by_month.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_неделя_первого_роста_цены_более_2%", "value": "25.09.2023", "nd": null, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_week.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_неделя_первого_всплеска_постов", "value": "13.11.2023", "nd": null, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_week.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_неделя_пика_постов", "value": "11.12.2023", "nd": null, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_week.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_неделя_пика_роста_цены", "value": "18.12.2023", "nd": null, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_week.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_пик_доли_постов_о_яйцах_нед_%", "value": 2.037489812550937, "nd": 1, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_week.csv", "note": "", "script": "08_symbolic_good"}
+{"key": "яйца_фон_доли_постов_о_яйцах_нед_%", "value": 0.0843448117058268, "nd": 2, "evidence": "описательный факт", "table": "результаты/таблицы/08_eggs_by_week.csv", "note": "", "script": "08_symbolic_good"}

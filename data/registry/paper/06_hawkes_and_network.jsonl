@@ -1,0 +1,42 @@
+{"key": "хоукс_каналов", "value": 25, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_событий", "value": 20206, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_мин_постов_на_канал", "value": 468, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_ветвление_всего", "value": 0.8825805329343277, "nd": 2, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_ветвление_быстрое", "value": 0.844990918240917, "nd": 2, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_ветвление_медленное", "value": 0.12543293861799962, "nd": 2, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_доля_фон_%", "value": 8.323988300678975, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_доля_фон_%_точно", "value": 8.323988300678975, "nd": 1, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_доля_заседания_%", "value": 0.24888630396763628, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_доля_заседания_%_точно", "value": 0.24888630396763628, "nd": 1, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_доля_быстрый_отклик_%", "value": 87.14643945144927, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_доля_быстрый_отклик_%_точно", "value": 87.14643945144927, "nd": 1, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_доля_медленный_отклик_%", "value": 4.280685943904141, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_доля_медленный_отклик_%_точно", "value": 4.280685943904141, "nd": 1, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_тест_подгонки_прошли", "value": 15, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_тест_подгонки_проверено", "value": 25, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_15дек_событий", "value": 171, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_15дек_доля_фон_%", "value": 2.283160959707321, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_15дек_доля_заседания_%", "value": 0.4964568522268821, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_15дек_доля_быстрый_отклик_%", "value": 95.54487183327184, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_15дек_доля_медленный_отклик_%", "value": 1.6755103547939534, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_первые3ч_доля_заседания_%", "value": 0.8753716870269044, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_первые3ч_доля_быстрый_%", "value": 97.11429609905431, "nd": 0, "evidence": "оценка модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_влияние_и_подписчики_спирмен", "value": 0.03153846153846154, "nd": 2, "evidence": "корреляция по оценке модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "хоукс_влияние_и_подписчики_p", "value": 0.8810361271223514, "nd": 2, "evidence": "корреляция по оценке модели", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "сеть_25_пересылок", "value": 1306, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "сеть_25_копий", "value": 9092, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "каналы_влияние_модели_и_сеть_спирмен", "value": 0.12425466665702292, "nd": 2, "evidence": "корреляция", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "каналы_влияние_модели_и_сеть_p", "value": 0.5540064398057525, "nd": 2, "evidence": "корреляция", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "сеть_25_исходящий_вес_и_подписчики_спирмен", "value": 0.36545490193242036, "nd": 2, "evidence": "корреляция", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "верхние_десятки_общих_каналов", "value": 4, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "пары_модель_и_сеть_спирмен", "value": 0.24486833430328786, "nd": 2, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "пары_модель_и_сеть_нуль_975", "value": 0.11979742722929455, "nd": 2, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "пары_модель_и_сеть_p", "value": 0.0004997501249375312, "nd": 3, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "пары_быстрая_и_сеть_спирмен", "value": 0.23004243386653225, "nd": 2, "evidence": "корреляция", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "пары_медленная_и_сеть_спирмен", "value": 0.17379720748412694, "nd": 2, "evidence": "корреляция", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "пар_всего", "value": 600, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "пар_с_сетевой_связью_%", "value": 44.0, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "сильнейшие_по_модели_с_сетевой_связью_%", "value": 68.33333333333333, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "слабые_по_модели_с_сетевой_связью_%", "value": 37.0, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "сильнейшие_по_сети_пар", "value": 67, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}
+{"key": "сильнейшие_по_сети_в_верхней_десятой_модели_%", "value": 31.343283582089555, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06_hawkes_and_network"}

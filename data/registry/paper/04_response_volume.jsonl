@@ -1,0 +1,13 @@
+{"key": "постов_в_регрессии", "value": 32568, "nd": 0, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "среднее_после_к_посылу", "value": 36.80625704622322, "nd": 1, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "среднее_после_против", "value": 29.257283517669276, "nd": 1, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "коэф_против_вперёд", "value": -0.14555133226187295, "nd": 2, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "после_против_меньше_постов_%", "value": 13.545449014161825, "nd": 0, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "коэф_против_вперёд_p", "value": 2.886488144169842e-41, "nd": 3, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "коэф_против_назад", "value": -0.009087930627267253, "nd": 2, "evidence": "плацебо (обратное окно)", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "отношение_вперёд_к_назад", "value": 16.015893852134337, "nd": 1, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "коэф_против_вперёд_t1", "value": -0.17362509099385387, "nd": 2, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "коэф_против_вперёд_t2", "value": -0.338203853909956, "nd": 2, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "коэф_против_вперёд_t3", "value": -0.13997824629001668, "nd": 2, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "коэф_против_вперёд_t4", "value": -0.13117637888438471, "nd": 2, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}
+{"key": "коэф_против_вперёд_t5", "value": -0.07174691241819299, "nd": 2, "evidence": "оценка с контролем", "table": "", "note": "", "script": "04_response_volume"}

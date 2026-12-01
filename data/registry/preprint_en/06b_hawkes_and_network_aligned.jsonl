@@ -1,0 +1,46 @@
+{"key": "выровн_каналов", "value": 25, "nd": 0, "evidence": "оценка модели (сохранённые параметры)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_событий", "value": 20206, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "сеть25_пересылок_все_посты", "value": 1306, "nd": 0, "evidence": "описательный факт (как в НИРС)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "сеть25_копий_все_посты", "value": 9092, "nd": 0, "evidence": "описательный факт (как в НИРС)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_связей_пересылки", "value": 294, "nd": 0, "evidence": "описательный факт (обе стороны релевантны)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_связей_дословные копии", "value": 242, "nd": 0, "evidence": "описательный факт (обе стороны релевантны)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_связей_близкие копии", "value": 647, "nd": 0, "evidence": "описательный факт (обе стороны релевантны)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_связей_все_слои", "value": 1183, "nd": 0, "evidence": "описательный факт (обе стороны релевантны)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_доля_связей_от_полной_сети_%", "value": 11.377187920753991, "nd": 1, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пересылки_на_пост_спирмен", "value": 0.03628454281560232, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пересылки_на_пост_p", "value": 0.8632875074753668, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пересылки_сырые_спирмен", "value": -0.012246632298975551, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пересылки_сырые_p", "value": 0.9536687931372212, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пересылки_на_пост_общих_в_пятёрке", "value": 1, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пересылки_сырые_общих_в_пятёрке", "value": 2, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_дословные_копии_на_пост_спирмен", "value": -0.0934635413010387, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_дословные_копии_на_пост_p", "value": 0.6567767690987338, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_дословные_копии_сырые_спирмен", "value": 0.11596168137652285, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_дословные_копии_сырые_p", "value": 0.5809536460107677, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_дословные_копии_на_пост_общих_в_пятёрке", "value": 0, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_дословные_копии_сырые_общих_в_пятёрке", "value": 1, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_близкие_копии_на_пост_спирмен", "value": 0.07545974211105413, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_близкие_копии_на_пост_p", "value": 0.7199735105702756, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_близкие_копии_сырые_спирмен", "value": 0.31754140391817337, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_близкие_копии_сырые_p", "value": 0.12191892528880129, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_близкие_копии_на_пост_общих_в_пятёрке", "value": 0, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_близкие_копии_сырые_общих_в_пятёрке", "value": 1, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_все_слои_на_пост_спирмен", "value": 0.15772264188662352, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_все_слои_на_пост_p", "value": 0.45146727258749686, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_все_слои_сырые_спирмен", "value": 0.3948432445427249, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_все_слои_сырые_p", "value": 0.0507785012731546, "nd": 2, "evidence": "корреляция (выровненная совокупность)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_все_слои_на_пост_общих_в_пятёрке", "value": 1, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_все_слои_сырые_общих_в_пятёрке", "value": 2, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "сверка_нирс_спирмен", "value": 0.12425466665702292, "nd": 2, "evidence": "сверка с сохранённым сравнением", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "сверка_нирс_p", "value": 0.5540064398057525, "nd": 2, "evidence": "сверка с сохранённым сравнением", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_первая_пятёрка_модели", "value": "Сигналы РЦБ; MarketTwits; РБК. Новости. Главное; Труба под Неглинной; bitkogan", "nd": null, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_первая_пятёрка_сети_на_пост", "value": "Банки, деньги, два офшора; Банкофф - Финансы; Сам ты инвестор!; РБК. Новости. Главное; Forbes Russia", "nd": null, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_первая_пятёрка_сети_сырая", "value": "Банки, деньги, два офшора; Банкофф - Финансы; Сам ты инвестор!; Forbes Russia; Банкста", "nd": null, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пары_сырые_связи_спирмен", "value": 0.19454831675931766, "nd": 2, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пары_сырые_связи_нуль_975", "value": 0.10030491800402248, "nd": 2, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пары_сырые_связи_p", "value": 0.0009995002498750624, "nd": 3, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пары_на_пост_источника_спирмен", "value": 0.1997091966611305, "nd": 2, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пары_на_пост_источника_нуль_975", "value": 0.10133733550396165, "nd": 2, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пары_на_пост_источника_p", "value": 0.0004997501249375312, "nd": 3, "evidence": "оценка с контролем (перестановка узлов)", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пар_всего", "value": 600, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}
+{"key": "выровн_пар_с_сетевой_связью_%", "value": 22.5, "nd": 0, "evidence": "описательный факт", "table": "", "note": "", "script": "06b_hawkes_and_network_aligned"}

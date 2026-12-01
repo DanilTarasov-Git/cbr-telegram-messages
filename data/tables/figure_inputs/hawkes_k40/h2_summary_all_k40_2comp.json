@@ -1,0 +1,26 @@
+{
+ "theme": "all",
+ "K": 40,
+ "N": 25426,
+ "T": 457.7,
+ "eta_total": 0.9072,
+ "eta_slow": 0.3153,
+ "eta_fast": 0.849,
+ "exo_background": 0.0538,
+ "exo_cb": 0.0033,
+ "endo_fast": 0.9015,
+ "endo_slow": 0.0414,
+ "ks_tested": 40,
+ "ks_pass": 25,
+ "H1_rho_out_vs_subs": [
+  0.035,
+  0.8325
+ ],
+ "H1_rho_out_vs_posts": [
+  -0.001,
+  0.9931
+ ],
+ "struct_rho_source_sink": -0.091,
+ "struct_rho_outfast_subs": 0.074,
+ "struct_rho_subs_views": 0.73
+}
